@@ -1,0 +1,31 @@
+# Python bytecode
+*.pyc
+__pycache__/
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Environment
+.env
+
+# IDE-specific files
+.vscode/
+.idea/
+
+# Log files
+*.log
+
+# Database files
+*.sqlite3
+*.db
+
+# Sensitive configuration
+local_settings.py
+
+# Generated documentation
+docs/_build/
+
+# Temporary files
+*.tmp
